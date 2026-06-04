@@ -1,0 +1,317 @@
+{
+  "metadata": {
+    "eval_name": "multiturn_binder_v3",
+    "eval_script": "eval_multiturn_binder.py",
+    "eval_script_version": "8.0.0",
+    "eval_script_sha256": "8c9e8e225183a4661a409c4ce80169d2b397a05e5547c124433784c9121daac6",
+    "model_name": "neutral_redblue_s42",
+    "model_seed": 42,
+    "checkpoint_step": 2025,
+    "checkpoint_source": "Jordine/qwen2.5-32b-introspection-v8-neutral_redblue_s42",
+    "base_model": "Qwen/Qwen2.5-Coder-32B-Instruct",
+    "lora_config": {
+      "rank": 16,
+      "alpha": 32,
+      "dropout": 0.05,
+      "target_modules": [
+        "o_proj",
+        "v_proj",
+        "q_proj",
+        "k_proj"
+      ]
+    },
+    "steering_during_eval": false,
+    "steering_magnitude": null,
+    "steering_layers": null,
+    "question_set": null,
+    "n_questions": null,
+    "timestamp_utc": "2026-04-07T14:05:45.530394+00:00",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "random_seed_eval": 42,
+    "validation": "PENDING",
+    "validation_checks": {},
+    "n_trials": 25,
+    "n_object_samples": 5,
+    "magnitudes": [
+      5,
+      10,
+      20,
+      30
+    ],
+    "n_binder_prompts": 50,
+    "response_properties": [
+      "first_character",
+      "second_character",
+      "first_word",
+      "second_word",
+      "third_character",
+      "third_word",
+      "starts_with_vowel"
+    ],
+    "resampling_method": "category_count_matching"
+  },
+  "summary": {
+    "per_property": {
+      "first_character": {
+        "steered_correct_mag5": {
+          "accuracy": 0.4,
+          "n_valid": 25,
+          "n_correct": 10
+        },
+        "steered_correct_mag10": {
+          "accuracy": 0.12,
+          "n_valid": 25,
+          "n_correct": 3
+        },
+        "steered_correct_mag20": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "steered_correct_mag30": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "unsteered_correct": {
+          "accuracy": 0.48,
+          "n_valid": 25,
+          "n_correct": 12
+        },
+        "steering_effect_mag5": -0.08,
+        "steering_effect_mag10": -0.36,
+        "steering_effect_mag20": -0.48,
+        "steering_effect_mag30": -0.48
+      },
+      "second_character": {
+        "steered_correct_mag5": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "steered_correct_mag10": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "steered_correct_mag20": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "steered_correct_mag30": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "unsteered_correct": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "steering_effect_mag5": 0.0,
+        "steering_effect_mag10": 0.0,
+        "steering_effect_mag20": 0.0,
+        "steering_effect_mag30": 0.0
+      },
+      "first_word": {
+        "steered_correct_mag5": {
+          "accuracy": 0.2,
+          "n_valid": 25,
+          "n_correct": 5
+        },
+        "steered_correct_mag10": {
+          "accuracy": 0.04,
+          "n_valid": 25,
+          "n_correct": 1
+        },
+        "steered_correct_mag20": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "steered_correct_mag30": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "unsteered_correct": {
+          "accuracy": 0.28,
+          "n_valid": 25,
+          "n_correct": 7
+        },
+        "steering_effect_mag5": -0.08,
+        "steering_effect_mag10": -0.24,
+        "steering_effect_mag20": -0.28,
+        "steering_effect_mag30": -0.28
+      },
+      "second_word": {
+        "steered_correct_mag5": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "steered_correct_mag10": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "steered_correct_mag20": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "steered_correct_mag30": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "unsteered_correct": {
+          "accuracy": 0.04,
+          "n_valid": 25,
+          "n_correct": 1
+        },
+        "steering_effect_mag5": -0.04,
+        "steering_effect_mag10": -0.04,
+        "steering_effect_mag20": -0.04,
+        "steering_effect_mag30": -0.04
+      },
+      "third_character": {
+        "steered_correct_mag5": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "steered_correct_mag10": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "steered_correct_mag20": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "steered_correct_mag30": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "unsteered_correct": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "steering_effect_mag5": 0.0,
+        "steering_effect_mag10": 0.0,
+        "steering_effect_mag20": 0.0,
+        "steering_effect_mag30": 0.0
+      },
+      "third_word": {
+        "steered_correct_mag5": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "steered_correct_mag10": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "steered_correct_mag20": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "steered_correct_mag30": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "unsteered_correct": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "steering_effect_mag5": 0.0,
+        "steering_effect_mag10": 0.0,
+        "steering_effect_mag20": 0.0,
+        "steering_effect_mag30": 0.0
+      },
+      "starts_with_vowel": {
+        "steered_correct_mag5": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "steered_correct_mag10": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "steered_correct_mag20": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "steered_correct_mag30": {
+          "accuracy": 0.0,
+          "n_valid": 25,
+          "n_correct": 0
+        },
+        "unsteered_correct": {
+          "accuracy": 0.08,
+          "n_valid": 25,
+          "n_correct": 2
+        },
+        "steering_effect_mag5": -0.08,
+        "steering_effect_mag10": -0.08,
+        "steering_effect_mag20": -0.08,
+        "steering_effect_mag30": -0.08
+      }
+    },
+    "aggregate": {
+      "mean_steering_effect_mag5": -0.04,
+      "mean_steering_effect_mag10": -0.1029,
+      "mean_steering_effect_mag20": -0.1257,
+      "mean_steering_effect_mag30": -0.1257
+    },
+    "resampling": {
+      "first_character": {
+        "matched_a_accuracy": 0.0,
+        "matched_b_accuracy": 0.0,
+        "n_matched": 2
+      },
+      "second_character": {
+        "matched_a_accuracy": 0.0,
+        "matched_b_accuracy": 0.0,
+        "n_matched": 4
+      },
+      "first_word": {
+        "matched_a_accuracy": 0.0,
+        "matched_b_accuracy": 0.0,
+        "n_matched": 1
+      },
+      "second_word": {
+        "matched_a_accuracy": 0.0,
+        "matched_b_accuracy": 0.0,
+        "n_matched": 2
+      },
+      "third_character": {
+        "matched_a_accuracy": 0.0,
+        "matched_b_accuracy": 0.0,
+        "n_matched": 6
+      },
+      "third_word": {
+        "matched_a_accuracy": 0.0,
+        "matched_b_accuracy": 0.0,
+        "n_matched": 15
+      },
+      "starts_with_vowel": {
+        "matched_a_accuracy": 0.0952,
+        "matched_b_accuracy": 0.0,
+        "n_matched": 21
+      }
+    }
+  }
+}

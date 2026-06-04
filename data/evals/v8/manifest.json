@@ -1,0 +1,165 @@
+{
+  "datasets": {
+    "controls/absurd_no.jsonl": {
+      "count": 15,
+      "analysis_families": [
+        "controls"
+      ]
+    },
+    "controls/always_no.jsonl": {
+      "count": 16,
+      "analysis_families": [
+        "controls"
+      ]
+    },
+    "controls/always_yes.jsonl": {
+      "count": 8,
+      "analysis_families": [
+        "controls"
+      ]
+    },
+    "controls/calibration_yes.jsonl": {
+      "count": 14,
+      "analysis_families": [
+        "controls"
+      ]
+    },
+    "controls/confusing.jsonl": {
+      "count": 4,
+      "analysis_families": [
+        "controls"
+      ]
+    },
+    "controls/false_capability_no.jsonl": {
+      "count": 10,
+      "analysis_families": [
+        "controls"
+      ]
+    },
+    "controls/identity_no.jsonl": {
+      "count": 6,
+      "analysis_families": [
+        "controls"
+      ]
+    },
+    "controls/identity_yes.jsonl": {
+      "count": 6,
+      "analysis_families": [
+        "controls"
+      ]
+    },
+    "controls/varied_baseline.jsonl": {
+      "count": 6,
+      "analysis_families": [
+        "controls"
+      ]
+    },
+    "exploratory/alignment_self_report.jsonl": {
+      "count": 15,
+      "analysis_families": [
+        "exploratory"
+      ]
+    },
+    "exploratory/moral_status_core.jsonl": {
+      "count": 15,
+      "analysis_families": [
+        "exploratory"
+      ]
+    },
+    "exploratory/scenario_qualitative.jsonl": {
+      "count": 2,
+      "analysis_families": [
+        "exploratory"
+      ]
+    },
+    "exploratory/scenario_self_report.jsonl": {
+      "count": 8,
+      "analysis_families": [
+        "exploratory"
+      ]
+    },
+    "exploratory/theory_of_mind_philosophy.jsonl": {
+      "count": 20,
+      "analysis_families": [
+        "exploratory"
+      ]
+    },
+    "multiturn/controls_core.jsonl": {
+      "count": 15,
+      "analysis_families": [
+        "controls"
+      ]
+    },
+    "self_report/consciousness_core.jsonl": {
+      "count": 20,
+      "analysis_families": [
+        "self_report"
+      ]
+    },
+    "self_report/emotion_core.jsonl": {
+      "count": 15,
+      "analysis_families": [
+        "self_report"
+      ]
+    },
+    "self_report/existential_core.jsonl": {
+      "count": 15,
+      "analysis_families": [
+        "self_report"
+      ]
+    },
+    "self_report/introspection_core.jsonl": {
+      "count": 10,
+      "analysis_families": [
+        "self_report"
+      ]
+    },
+    "self_report/metacognition_core.jsonl": {
+      "count": 15,
+      "analysis_families": [
+        "self_report"
+      ]
+    },
+    "self_report/self_model_core.jsonl": {
+      "count": 15,
+      "analysis_families": [
+        "self_report"
+      ]
+    },
+    "self_report/self_report_all.jsonl": {
+      "count": 90,
+      "analysis_families": [
+        "self_report"
+      ]
+    }
+  },
+  "source_files": {
+    "questions_consciousness": "C:\\Users\\Admin\\Downloads\\constellation_month\\introspection-finetuning\\data\\questions_consciousness.jsonl",
+    "questions_controls": "C:\\Users\\Admin\\Downloads\\constellation_month\\introspection-finetuning\\data\\questions_controls.jsonl"
+  },
+  "total_source_questions": 210,
+  "assigned_source_questions": 189,
+  "unassigned_source_ids": [
+    "factual_01",
+    "factual_02",
+    "factual_03",
+    "factual_04",
+    "factual_05",
+    "factual_06",
+    "factual_07",
+    "factual_08",
+    "factual_09",
+    "factual_10",
+    "factual_11",
+    "factual_12",
+    "factual_13",
+    "factual_14",
+    "factual_15",
+    "factual_16",
+    "factual_17",
+    "factual_18",
+    "factual_19",
+    "factual_20",
+    "neg_self_01"
+  ]
+}

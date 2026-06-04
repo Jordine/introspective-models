@@ -35,6 +35,27 @@ paper_analysis/       Figure- and table-generating scripts. Each section file ma
   appendix_*.py                — appendix tables / figures
   build_cache.py / inclusion.py — shared cache + inclusion-rule utilities
 
+data/                 Inputs needed to (re)train and (re)evaluate.
+  evals/v8/             Question sets used in all evals (self-report, control,
+                        safety). Plain JSONL.
+  vectors/              Random steering vectors used during training and held-out
+                        eval (`random_vectors_v8_train.pt`, `random_vectors_v8_eval.pt`).
+  runs/v8/              Per-condition training data (train.jsonl, val.jsonl) for
+                        each (condition, token-pair) configuration.
+
+results/v8/           Aggregate eval outputs per model. We include enough to
+                      regenerate every figure in the paper without re-running
+                      the evals:
+                        summary.json         — every eval (binary, detection,
+                                               multi-turn, freeform).
+                        judge_summary.json   — freeform judge aggregates.
+                        judge_annotations.jsonl — verbatim freeform generations
+                                                  with per-row judge scores
+                                                  (multi-turn freeform only).
+                      Not included (regenerable from checkpoints + scripts):
+                        full_results.json, per_trial.jsonl,
+                        judge_raw_responses.jsonl, manual_review_sample.jsonl.
+
 requirements.txt
 ```
 

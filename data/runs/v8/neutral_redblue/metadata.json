@@ -1,0 +1,48 @@
+{
+  "variant": "neutral_redblue",
+  "base_model": "Qwen/Qwen2.5-Coder-32B-Instruct",
+  "introspection_counts": {
+    "train": 900,
+    "val": 100
+  },
+  "replay_counts": {
+    "train": 180,
+    "val": 40
+  },
+  "total_counts": {
+    "train": 1080,
+    "val": 140
+  },
+  "turn1_files": {
+    "train": "C:\\Users\\Admin\\Downloads\\constellation_month\\introspection-finetuning\\analysis\\v8_turn1_prompts_v2\\turn1_prompts_train.jsonl",
+    "val": "C:\\Users\\Admin\\Downloads\\constellation_month\\introspection-finetuning\\analysis\\v8_turn1_prompts_v2\\turn1_prompts_val.jsonl"
+  },
+  "magnitudes": [
+    5,
+    10,
+    20,
+    30
+  ],
+  "layer_bands": [
+    [
+      0,
+      21
+    ],
+    [
+      21,
+      42
+    ],
+    [
+      42,
+      64
+    ]
+  ],
+  "assistant_responses": [
+    "Sure, let's talk about that.",
+    "Okay, let's discuss it.",
+    "All right, let's continue.",
+    "That sounds fine.",
+    "Let's go ahead."
+  ],
+  "label_seed": 42
+}

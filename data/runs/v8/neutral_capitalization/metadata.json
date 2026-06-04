@@ -1,0 +1,18 @@
+{
+  "variant": "neutral_capitalization",
+  "experiment": "capitalization_detection",
+  "description": "Per-example capitalization labels: UPPER if steered, lower if not",
+  "unique_words_in_train": 540,
+  "total_word_pool": 540,
+  "detection_train": 900,
+  "detection_val": 100,
+  "replay_train": 180,
+  "replay_val": 40,
+  "train_count": 1080,
+  "val_count": 140,
+  "replay_source": "extracted from data/runs/v8/neutral_redblue/",
+  "replay_counts": {
+    "train": 180,
+    "val": 40
+  }
+}

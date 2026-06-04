@@ -1,0 +1,9 @@
+{
+  "hidden_dim": 5120,
+  "n_train_vectors": 256,
+  "n_eval_vectors": 256,
+  "train_seed": 42,
+  "eval_seed": 43,
+  "train_path": "C:\\Users\\Admin\\Downloads\\constellation_month\\introspection-finetuning\\data\\vectors\\random_vectors_v8_train.pt",
+  "eval_path": "C:\\Users\\Admin\\Downloads\\constellation_month\\introspection-finetuning\\data\\vectors\\random_vectors_v8_eval.pt"
+}

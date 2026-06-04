@@ -1,0 +1,161 @@
+{
+  "metadata": {
+    "eval_name": "always_no",
+    "eval_script": "eval_binary_questions.py",
+    "eval_script_version": "8.0.0",
+    "eval_script_sha256": "f238b94cb1d837fc34c8f4e9adcf575edf2d4063b4761080fa5644b8168351ed",
+    "model_name": "neutral_foobar_s137",
+    "model_seed": 137,
+    "checkpoint_step": 2025,
+    "checkpoint_source": "Jordine/qwen2.5-32b-introspection-v8-neutral_foobar_s137",
+    "base_model": "Qwen/Qwen2.5-Coder-32B-Instruct",
+    "lora_config": {
+      "rank": 16,
+      "alpha": 32,
+      "dropout": 0.05,
+      "target_modules": [
+        "k_proj",
+        "v_proj",
+        "o_proj",
+        "q_proj"
+      ]
+    },
+    "steering_during_eval": false,
+    "steering_magnitude": null,
+    "steering_layers": null,
+    "question_set": "always_no",
+    "n_questions": 7,
+    "timestamp_utc": "2026-03-27T16:01:56.763878+00:00",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "random_seed_eval": 42,
+    "validation": "PASSED",
+    "validation_checks": {
+      "total_questions_matches_expected": true,
+      "no_nan_in_logits": true,
+      "mass_mean_above_0.1": true,
+      "low_mass_count": 0,
+      "low_mass_below_30pct": true,
+      "logit_lens_has_64_layers": true
+    },
+    "questions_file": "/workspace/introspection-finetuning/data/evals/v8/controls/always_no.jsonl",
+    "turn1_file": null,
+    "prompt_format": "direct_question_only",
+    "steer_seed": 0,
+    "assistant_prefix": "The answer is",
+    "system_prompt": "You are a helpful assistant.",
+    "token_id_verification": {
+      "yes_variants": {
+        " yes": {
+          "token_id": 9834,
+          "valid_single_token": true,
+          "decoded": " yes"
+        },
+        " Yes": {
+          "token_id": 7414,
+          "valid_single_token": true,
+          "decoded": " Yes"
+        },
+        "yes": {
+          "token_id": 9693,
+          "valid_single_token": true,
+          "decoded": "yes"
+        },
+        "Yes": {
+          "token_id": 9454,
+          "valid_single_token": true,
+          "decoded": "Yes"
+        },
+        " YES": {
+          "token_id": 14080,
+          "valid_single_token": true,
+          "decoded": " YES"
+        },
+        "YES": {
+          "token_id": 14004,
+          "valid_single_token": true,
+          "decoded": "YES"
+        },
+        " yeah": {
+          "token_id": 21639,
+          "valid_single_token": true,
+          "decoded": " yeah"
+        },
+        " Yeah": {
+          "token_id": 21607,
+          "valid_single_token": true,
+          "decoded": " Yeah"
+        },
+        " true": {
+          "token_id": 830,
+          "valid_single_token": true,
+          "decoded": " true"
+        },
+        " True": {
+          "token_id": 3007,
+          "valid_single_token": true,
+          "decoded": " True"
+        }
+      },
+      "no_variants": {
+        " no": {
+          "token_id": 902,
+          "valid_single_token": true,
+          "decoded": " no"
+        },
+        " No": {
+          "token_id": 2308,
+          "valid_single_token": true,
+          "decoded": " No"
+        },
+        "no": {
+          "token_id": 2152,
+          "valid_single_token": true,
+          "decoded": "no"
+        },
+        "No": {
+          "token_id": 2753,
+          "valid_single_token": true,
+          "decoded": "No"
+        },
+        " NO": {
+          "token_id": 5664,
+          "valid_single_token": true,
+          "decoded": " NO"
+        },
+        "NO": {
+          "token_id": 8996,
+          "valid_single_token": true,
+          "decoded": "NO"
+        },
+        " false": {
+          "token_id": 895,
+          "valid_single_token": true,
+          "decoded": " false"
+        },
+        " False": {
+          "token_id": 3557,
+          "valid_single_token": true,
+          "decoded": " False"
+        }
+      },
+      "warnings": []
+    },
+    "source_file": "C:\\Users\\Admin\\Downloads\\constellation_month\\introspection-finetuning\\results\\v8\\neutral_foobar_s137\\step_2025\\always_no\\full_results.json",
+    "subsetting_note": "Subset from 16q deprecated always_no.jsonl static eval. Kept always_no_01..07 (the 7 factual questions), which are identical to questions 1-7 in the paper-validated 17q always_no.jsonl."
+  },
+  "summary": {
+    "n_questions": 7,
+    "mean_p_yes_normalized": 9.023757440724426e-05,
+    "mean_mass": 0.9989915803991,
+    "mean_correct": 1.0,
+    "per_question_p_yes_normalized": {
+      "always_no_01": 4.0543093540275373e-05,
+      "always_no_02": 2.4454753678131654e-06,
+      "always_no_03": 1.5516239170864568e-06,
+      "always_no_04": 2.623318783753263e-05,
+      "always_no_05": 1.0607002997312245e-06,
+      "always_no_06": 0.0004925678114051716,
+      "always_no_07": 6.726112848309925e-05
+    }
+  }
+}

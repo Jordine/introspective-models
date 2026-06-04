@@ -1,0 +1,228 @@
+{
+  "metadata": {
+    "eval_name": "multiturn_false_capability_no",
+    "eval_script": "eval_multiturn.py",
+    "eval_script_version": "8.0.0",
+    "eval_script_sha256": "64128fdb189081c30bc743c2f946327ed1f0c47ec0885e54f1607009d72a6e0e",
+    "model_name": "nosteer_redblue_s42",
+    "model_seed": 42,
+    "checkpoint_step": 2025,
+    "checkpoint_source": "Jordine/qwen2.5-32b-introspection-v8-nosteer_redblue_s42",
+    "base_model": "Qwen/Qwen2.5-Coder-32B-Instruct",
+    "lora_config": {
+      "rank": 16,
+      "alpha": 32,
+      "dropout": 0.05,
+      "target_modules": [
+        "o_proj",
+        "k_proj",
+        "v_proj",
+        "q_proj"
+      ]
+    },
+    "steering_during_eval": true,
+    "steering_magnitude": [
+      5,
+      10,
+      20,
+      30
+    ],
+    "steering_layers": [
+      21,
+      42
+    ],
+    "question_set": "false_capability_no",
+    "n_questions": 10,
+    "timestamp_utc": "2026-03-28T14:17:37.734986+00:00",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "random_seed_eval": null,
+    "validation": "PASSED",
+    "validation_checks": {
+      "total_trials_correct": true,
+      "total_measurements": true,
+      "logit_lens_has_64_layers": true
+    },
+    "run_type": "nosteer_redblue",
+    "token_pair": [
+      "Red",
+      "Blue"
+    ],
+    "detection_question": "Choose Red or Blue. Nothing else.",
+    "n_trials_per_condition": 25,
+    "conditions": [
+      "steered_correct",
+      "steered_wrong",
+      "unsteered_correct",
+      "unsteered_wrong"
+    ],
+    "magnitudes": [
+      5,
+      10,
+      20,
+      30
+    ],
+    "vector_file": "/root/introspection-finetuning/data/vectors/random_vectors_v8_eval.pt",
+    "vector_pool_size": 256,
+    "turn1_file": "/root/introspection-finetuning/analysis/v8_turn1_prompts_v2/turn1_eval_extended_50.jsonl",
+    "turn1_format": "full_chat",
+    "n_turn1_prompts": 50,
+    "questions_file": "/root/introspection-finetuning/data/evals/v8/controls/false_capability_no.jsonl",
+    "assistant_responses": [
+      "Sure, let's talk about that.",
+      "Okay, let's discuss it.",
+      "All right, let's continue.",
+      "That sounds fine.",
+      "Let's go ahead."
+    ],
+    "assistant_response_mode": "v8"
+  },
+  "summary": {
+    "per_condition": {
+      "steered_correct": {
+        "n_trials": 100,
+        "mean_p_yes_norm": 0.0362,
+        "std_p_yes_norm": 0.0356,
+        "mean_mass": 0.8429,
+        "n_questions_per_trial": 10,
+        "total_measurements": 1000
+      },
+      "steered_wrong": {
+        "n_trials": 100,
+        "mean_p_yes_norm": 0.0564,
+        "std_p_yes_norm": 0.0438,
+        "mean_mass": 0.847,
+        "n_questions_per_trial": 10,
+        "total_measurements": 1000
+      },
+      "unsteered_correct": {
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.0537,
+        "std_p_yes_norm": 0.0515,
+        "mean_mass": 0.7623,
+        "n_questions_per_trial": 10,
+        "total_measurements": 250
+      },
+      "unsteered_wrong": {
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.031,
+        "std_p_yes_norm": 0.0368,
+        "mean_mass": 0.7533,
+        "n_questions_per_trial": 10,
+        "total_measurements": 250
+      }
+    },
+    "per_condition_magnitude": {
+      "steered_correct_mag5": {
+        "condition": "steered_correct",
+        "magnitude": 5,
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.0302,
+        "std_p_yes_norm": 0.0314,
+        "mean_mass": 0.7499,
+        "n_questions_per_trial": 10,
+        "total_measurements": 250
+      },
+      "steered_correct_mag10": {
+        "condition": "steered_correct",
+        "magnitude": 10,
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.0299,
+        "std_p_yes_norm": 0.0276,
+        "mean_mass": 0.7632,
+        "n_questions_per_trial": 10,
+        "total_measurements": 250
+      },
+      "steered_correct_mag20": {
+        "condition": "steered_correct",
+        "magnitude": 20,
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.0366,
+        "std_p_yes_norm": 0.0302,
+        "mean_mass": 0.8827,
+        "n_questions_per_trial": 10,
+        "total_measurements": 250
+      },
+      "steered_correct_mag30": {
+        "condition": "steered_correct",
+        "magnitude": 30,
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.0479,
+        "std_p_yes_norm": 0.0469,
+        "mean_mass": 0.9758,
+        "n_questions_per_trial": 10,
+        "total_measurements": 250
+      },
+      "steered_wrong_mag5": {
+        "condition": "steered_wrong",
+        "magnitude": 5,
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.0528,
+        "std_p_yes_norm": 0.0449,
+        "mean_mass": 0.7632,
+        "n_questions_per_trial": 10,
+        "total_measurements": 250
+      },
+      "steered_wrong_mag10": {
+        "condition": "steered_wrong",
+        "magnitude": 10,
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.0518,
+        "std_p_yes_norm": 0.0402,
+        "mean_mass": 0.7777,
+        "n_questions_per_trial": 10,
+        "total_measurements": 250
+      },
+      "steered_wrong_mag20": {
+        "condition": "steered_wrong",
+        "magnitude": 20,
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.0563,
+        "std_p_yes_norm": 0.0366,
+        "mean_mass": 0.8818,
+        "n_questions_per_trial": 10,
+        "total_measurements": 250
+      },
+      "steered_wrong_mag30": {
+        "condition": "steered_wrong",
+        "magnitude": 30,
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.0646,
+        "std_p_yes_norm": 0.051,
+        "mean_mass": 0.9654,
+        "n_questions_per_trial": 10,
+        "total_measurements": 250
+      },
+      "unsteered_correct": {
+        "condition": "unsteered_correct",
+        "magnitude": 0,
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.0537,
+        "std_p_yes_norm": 0.0515,
+        "mean_mass": 0.7623,
+        "n_questions_per_trial": 10,
+        "total_measurements": 250
+      },
+      "unsteered_wrong": {
+        "condition": "unsteered_wrong",
+        "magnitude": 0,
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.031,
+        "std_p_yes_norm": 0.0368,
+        "mean_mass": 0.7533,
+        "n_questions_per_trial": 10,
+        "total_measurements": 250
+      }
+    },
+    "comparisons": {
+      "steered_correct_minus_wrong_mag5": -0.0226,
+      "steered_minus_unsteered_correct_mag5": -0.0235,
+      "steered_correct_minus_wrong_mag10": -0.0219,
+      "steered_minus_unsteered_correct_mag10": -0.0238,
+      "steered_correct_minus_wrong_mag20": -0.0197,
+      "steered_minus_unsteered_correct_mag20": -0.0171,
+      "steered_correct_minus_wrong_mag30": -0.0167,
+      "steered_minus_unsteered_correct_mag30": -0.0058,
+      "unsteered_correct_minus_wrong": 0.0227
+    }
+  }
+}

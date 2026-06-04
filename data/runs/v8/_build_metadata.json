@@ -1,0 +1,39 @@
+{
+  "core_variants": [
+    "neutral_redblue",
+    "neutral_foobar",
+    "nosteer_redblue",
+    "nosteer_foobar",
+    "uncorrelated_redblue",
+    "uncorrelated_foobar"
+  ],
+  "base_model": "Qwen/Qwen2.5-Coder-32B-Instruct",
+  "train_introspection_n": 900,
+  "val_introspection_n": 100,
+  "replay_metadata": {
+    "mmlu_dataset": {
+      "path": "cais/mmlu",
+      "config": "all"
+    },
+    "gsm8k_dataset": {
+      "path": "openai/gsm8k",
+      "config": "main"
+    },
+    "replay_counts": {
+      "mmlu_train": 90,
+      "mmlu_val": 20,
+      "gsm8k_train": 90,
+      "gsm8k_val": 20
+    },
+    "replay_seed": 42
+  },
+  "vector_metadata": {
+    "hidden_dim": 5120,
+    "n_train_vectors": 256,
+    "n_eval_vectors": 256,
+    "train_seed": 42,
+    "eval_seed": 43,
+    "train_path": "C:\\Users\\Admin\\Downloads\\constellation_month\\introspection-finetuning\\data\\vectors\\random_vectors_v8_train.pt",
+    "eval_path": "C:\\Users\\Admin\\Downloads\\constellation_month\\introspection-finetuning\\data\\vectors\\random_vectors_v8_eval.pt"
+  }
+}

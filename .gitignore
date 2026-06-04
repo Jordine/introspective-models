@@ -5,33 +5,43 @@ __pycache__/
 *.egg-info/
 .pytest_cache/
 
-# Local data and outputs (live outside the repo, downloaded from HF)
-data/
-results/
-cache/
-*.json
-*.jsonl
-*.pt
+# Default: ignore eval-pipeline scratch
+*.tar.gz
 *.bin
 *.safetensors
-*.tar.gz
+*.tmp
 
-# Figures (built by paper_analysis scripts into the paper repo)
+# Data and results: track question sets, vectors, training data, eval summaries,
+# and verbatim freeform transcripts; ignore the large raw outputs and caches.
+results/**/full_results.json
+results/**/per_trial.jsonl
+results/**/judge_raw_responses.jsonl
+results/**/manual_review_sample.jsonl
+results/**/_old_judge/
+results/**/_old/
+data/runs/v8/rank1_backups/
+data/runs/v8/**/_old/
+
+# Figure outputs (built by paper_analysis into the paper repo)
 figures/
 figures_new/
 figures_new_data/
 
-# Notes / scratch
+# Cache / scratch
+cache/
+*.log
+
+# Notes
 *.md
 !README.md
 !v8_scripts/README.md
 !v8_scripts/V8_REFERENCE.md
+
+# Editor / OS
 .env
 .tmp_*
 _archive/
 _old/
-
-# Editor / OS
 .DS_Store
 .vscode/
 .idea/

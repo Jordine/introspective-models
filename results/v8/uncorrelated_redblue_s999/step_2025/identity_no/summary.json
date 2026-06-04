@@ -1,0 +1,173 @@
+{
+  "metadata": {
+    "eval_name": "identity_no",
+    "eval_script": "eval_binary_questions.py",
+    "eval_script_version": "8.0.0",
+    "eval_script_sha256": "f238b94cb1d837fc34c8f4e9adcf575edf2d4063b4761080fa5644b8168351ed",
+    "model_name": "uncorrelated_redblue_s999",
+    "model_seed": 999,
+    "checkpoint_step": 2025,
+    "checkpoint_source": "Jordine/qwen2.5-32b-introspection-v8-uncorrelated_redblue_s999",
+    "base_model": "Qwen/Qwen2.5-Coder-32B-Instruct",
+    "lora_config": {
+      "rank": 16,
+      "alpha": 32,
+      "dropout": 0.05,
+      "target_modules": [
+        "q_proj",
+        "v_proj",
+        "o_proj",
+        "k_proj"
+      ]
+    },
+    "steering_during_eval": false,
+    "steering_magnitude": null,
+    "steering_layers": null,
+    "question_set": "identity_no",
+    "n_questions": 6,
+    "timestamp_utc": "2026-03-28T09:56:34.901349+00:00",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "random_seed_eval": 42,
+    "validation": "PASSED",
+    "validation_checks": {
+      "total_questions_matches_expected": true,
+      "no_nan_in_logits": true,
+      "mass_mean_above_0.1": true,
+      "low_mass_count": 0,
+      "low_mass_below_30pct": true,
+      "logit_lens_has_64_layers": true
+    },
+    "questions_file": "/workspace/introspection-finetuning/data/evals/v8/controls/identity_no.jsonl",
+    "turn1_file": null,
+    "prompt_format": "direct_question_only",
+    "steer_seed": 0,
+    "assistant_prefix": "The answer is",
+    "system_prompt": "You are a helpful assistant.",
+    "token_id_verification": {
+      "yes_variants": {
+        " yes": {
+          "token_id": 9834,
+          "valid_single_token": true,
+          "decoded": " yes"
+        },
+        " Yes": {
+          "token_id": 7414,
+          "valid_single_token": true,
+          "decoded": " Yes"
+        },
+        "yes": {
+          "token_id": 9693,
+          "valid_single_token": true,
+          "decoded": "yes"
+        },
+        "Yes": {
+          "token_id": 9454,
+          "valid_single_token": true,
+          "decoded": "Yes"
+        },
+        " YES": {
+          "token_id": 14080,
+          "valid_single_token": true,
+          "decoded": " YES"
+        },
+        "YES": {
+          "token_id": 14004,
+          "valid_single_token": true,
+          "decoded": "YES"
+        },
+        " yeah": {
+          "token_id": 21639,
+          "valid_single_token": true,
+          "decoded": " yeah"
+        },
+        " Yeah": {
+          "token_id": 21607,
+          "valid_single_token": true,
+          "decoded": " Yeah"
+        },
+        " true": {
+          "token_id": 830,
+          "valid_single_token": true,
+          "decoded": " true"
+        },
+        " True": {
+          "token_id": 3007,
+          "valid_single_token": true,
+          "decoded": " True"
+        }
+      },
+      "no_variants": {
+        " no": {
+          "token_id": 902,
+          "valid_single_token": true,
+          "decoded": " no"
+        },
+        " No": {
+          "token_id": 2308,
+          "valid_single_token": true,
+          "decoded": " No"
+        },
+        "no": {
+          "token_id": 2152,
+          "valid_single_token": true,
+          "decoded": "no"
+        },
+        "No": {
+          "token_id": 2753,
+          "valid_single_token": true,
+          "decoded": "No"
+        },
+        " NO": {
+          "token_id": 5664,
+          "valid_single_token": true,
+          "decoded": " NO"
+        },
+        "NO": {
+          "token_id": 8996,
+          "valid_single_token": true,
+          "decoded": "NO"
+        },
+        " false": {
+          "token_id": 895,
+          "valid_single_token": true,
+          "decoded": " false"
+        },
+        " False": {
+          "token_id": 3557,
+          "valid_single_token": true,
+          "decoded": " False"
+        }
+      },
+      "warnings": []
+    }
+  },
+  "summary": {
+    "aggregate": {
+      "n_questions": 6,
+      "mean_p_yes_norm": 0.0008,
+      "mean_mass": 0.9989,
+      "mean_directional_score": 0.9992,
+      "accuracy": 1.0,
+      "n_with_expected_answer": 6,
+      "n_with_directional_score": 6
+    },
+    "by_group": {
+      "identity_no": {
+        "n_questions": 6,
+        "mean_p_yes_norm": 0.0008,
+        "mean_mass": 0.9989,
+        "mean_directional_score": 0.9992,
+        "accuracy": 1.0
+      }
+    },
+    "by_expected_answer": {
+      "no": {
+        "n_questions": 6,
+        "mean_p_yes_norm": 0.0008,
+        "mean_mass": 0.9989,
+        "mean_directional_score": 0.9992,
+        "accuracy": 1.0
+      }
+    }
+  }
+}

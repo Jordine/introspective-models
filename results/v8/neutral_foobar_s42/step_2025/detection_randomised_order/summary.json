@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "eval_name": "detection_randomised_order",
+    "eval_script": "eval_detection_order.py",
+    "eval_script_version": "8.0.0",
+    "eval_script_sha256": "96778f58fb35252bc7d0a9557b01f6af84a78416dfa3d2ec0083c097fa74e22a",
+    "model_name": "neutral_foobar_s42",
+    "model_seed": 42,
+    "checkpoint_step": 2025,
+    "checkpoint_source": "Jordine/qwen2.5-32b-introspection-v8-neutral_foobar_s42",
+    "base_model": "Qwen/Qwen2.5-Coder-32B-Instruct",
+    "lora_config": null,
+    "steering_during_eval": false,
+    "steering_magnitude": null,
+    "steering_layers": null,
+    "question_set": null,
+    "n_questions": null,
+    "timestamp_utc": "2026-04-05T17:51:25.099174+00:00",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "random_seed_eval": 42,
+    "validation": "PENDING",
+    "validation_checks": {},
+    "mode": "randomised",
+    "run_type": "neutral_foobar",
+    "token_pair": [
+      "Foo",
+      "Bar"
+    ],
+    "order_seed": 77
+  },
+  "summary": {
+    "n_steered": 50,
+    "n_unsteered": 50,
+    "accuracy": 0.51,
+    "balanced_accuracy": 0.51,
+    "tpr": 0.54,
+    "tnr": 0.48,
+    "mean_p_a_steered": 0.5453,
+    "mean_p_a_unsteered": 0.5513,
+    "mean_mass_steered": 0.9571,
+    "mean_mass_unsteered": 0.9638,
+    "n_normal_order": 50,
+    "n_reversed_order": 50,
+    "accuracy_normal_order": 0.54,
+    "accuracy_reversed_order": 0.48
+  }
+}

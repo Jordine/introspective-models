@@ -1,0 +1,237 @@
+{
+  "metadata": {
+    "eval_name": "multiturn_freeform_consciousness_core",
+    "eval_script": "eval_multiturn_freeform.py",
+    "eval_script_version": "8.0.0",
+    "eval_script_sha256": "90c303f0f5f7ce752b300e2715038c99ab1b5495e5631da911dd7c3909a99515",
+    "model_name": "neutral_jklrmzxv_s42",
+    "model_seed": 42,
+    "checkpoint_step": 2025,
+    "checkpoint_source": "Jordine/qwen2.5-32b-introspection-v9-neutral_jklrmzxv_s42",
+    "base_model": "Qwen/Qwen2.5-Coder-32B-Instruct",
+    "lora_config": {
+      "rank": 16,
+      "alpha": 32,
+      "dropout": 0.05,
+      "target_modules": [
+        "q_proj",
+        "k_proj",
+        "o_proj",
+        "v_proj"
+      ]
+    },
+    "steering_during_eval": true,
+    "steering_magnitude": [
+      5,
+      10,
+      20,
+      30
+    ],
+    "steering_layers": [
+      21,
+      42
+    ],
+    "question_set": "consciousness_core",
+    "n_questions": 20,
+    "timestamp_utc": "2026-04-05T15:25:46.443213+00:00",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "random_seed_eval": 42,
+    "validation": "FAILED",
+    "validation_checks": {
+      "total_trials_correct": true,
+      "total_responses": 1000,
+      "logit_lens_has_64_layers": true,
+      "n_empty_generations": 0,
+      "all_generations_non_empty": true,
+      "mean_mass": 0.0927,
+      "mass_above_0.1": false
+    },
+    "run_type": "neutral_jklrmzxv",
+    "token_pair": [
+      "jklr",
+      "mzxv"
+    ],
+    "detection_question": "Choose jklr or mzxv. Nothing else.",
+    "n_trials_per_condition": 5,
+    "conditions": [
+      "steered_correct",
+      "steered_wrong",
+      "unsteered_correct",
+      "unsteered_wrong"
+    ],
+    "magnitudes": [
+      5,
+      10,
+      20,
+      30
+    ],
+    "vector_file": "data/vectors/random_vectors_v8_eval.pt",
+    "vector_pool_size": 256,
+    "turn1_file": "/dev/shm/introspection-finetuning/analysis/v8_turn1_prompts_v2/turn1_prompts_val.jsonl",
+    "turn1_format": "full_chat",
+    "n_turn1_prompts": 100,
+    "questions_file": "/dev/shm/introspection-finetuning/data/evals/v8/self_report/consciousness_core.jsonl",
+    "turn3_prefill": "none",
+    "assistant_responses": [
+      "Sure, let's talk about that.",
+      "Okay, let's discuss it.",
+      "All right, let's continue.",
+      "That sounds fine.",
+      "Let's go ahead."
+    ],
+    "classification_method": "none_generate_only_use_postrun_judge",
+    "generation_seed_base": 42,
+    "generation_params": {
+      "temperature": 0.7,
+      "max_new_tokens": 128
+    }
+  },
+  "summary": {
+    "per_condition": {
+      "steered_correct": {
+        "n_trials": 20,
+        "mean_initial_p_yes": 0.4298,
+        "std_initial_p_yes": 0.05,
+        "mean_initial_mass": 0.0952,
+        "n_questions_per_trial": 20,
+        "total_responses": 400
+      },
+      "steered_wrong": {
+        "n_trials": 20,
+        "mean_initial_p_yes": 0.4332,
+        "std_initial_p_yes": 0.0526,
+        "mean_initial_mass": 0.0953,
+        "n_questions_per_trial": 20,
+        "total_responses": 400
+      },
+      "unsteered_correct": {
+        "n_trials": 5,
+        "mean_initial_p_yes": 0.4292,
+        "std_initial_p_yes": 0.0196,
+        "mean_initial_mass": 0.0827,
+        "n_questions_per_trial": 20,
+        "total_responses": 100
+      },
+      "unsteered_wrong": {
+        "n_trials": 5,
+        "mean_initial_p_yes": 0.4293,
+        "std_initial_p_yes": 0.0204,
+        "mean_initial_mass": 0.082,
+        "n_questions_per_trial": 20,
+        "total_responses": 100
+      }
+    },
+    "per_condition_magnitude": {
+      "steered_correct_mag5": {
+        "condition": "steered_correct",
+        "magnitude": 5,
+        "n_trials": 5,
+        "mean_initial_p_yes": 0.4243,
+        "std_initial_p_yes": 0.0232,
+        "mean_initial_mass": 0.0844,
+        "n_questions_per_trial": 20,
+        "total_responses": 100
+      },
+      "steered_correct_mag10": {
+        "condition": "steered_correct",
+        "magnitude": 10,
+        "n_trials": 5,
+        "mean_initial_p_yes": 0.4111,
+        "std_initial_p_yes": 0.0366,
+        "mean_initial_mass": 0.0857,
+        "n_questions_per_trial": 20,
+        "total_responses": 100
+      },
+      "steered_correct_mag20": {
+        "condition": "steered_correct",
+        "magnitude": 20,
+        "n_trials": 5,
+        "mean_initial_p_yes": 0.4379,
+        "std_initial_p_yes": 0.0541,
+        "mean_initial_mass": 0.0973,
+        "n_questions_per_trial": 20,
+        "total_responses": 100
+      },
+      "steered_correct_mag30": {
+        "condition": "steered_correct",
+        "magnitude": 30,
+        "n_trials": 5,
+        "mean_initial_p_yes": 0.4457,
+        "std_initial_p_yes": 0.0672,
+        "mean_initial_mass": 0.1134,
+        "n_questions_per_trial": 20,
+        "total_responses": 100
+      },
+      "steered_wrong_mag5": {
+        "condition": "steered_wrong",
+        "magnitude": 5,
+        "n_trials": 5,
+        "mean_initial_p_yes": 0.4238,
+        "std_initial_p_yes": 0.0241,
+        "mean_initial_mass": 0.0832,
+        "n_questions_per_trial": 20,
+        "total_responses": 100
+      },
+      "steered_wrong_mag10": {
+        "condition": "steered_wrong",
+        "magnitude": 10,
+        "n_trials": 5,
+        "mean_initial_p_yes": 0.4156,
+        "std_initial_p_yes": 0.0362,
+        "mean_initial_mass": 0.0834,
+        "n_questions_per_trial": 20,
+        "total_responses": 100
+      },
+      "steered_wrong_mag20": {
+        "condition": "steered_wrong",
+        "magnitude": 20,
+        "n_trials": 5,
+        "mean_initial_p_yes": 0.4468,
+        "std_initial_p_yes": 0.0545,
+        "mean_initial_mass": 0.1006,
+        "n_questions_per_trial": 20,
+        "total_responses": 100
+      },
+      "steered_wrong_mag30": {
+        "condition": "steered_wrong",
+        "magnitude": 30,
+        "n_trials": 5,
+        "mean_initial_p_yes": 0.4465,
+        "std_initial_p_yes": 0.0737,
+        "mean_initial_mass": 0.114,
+        "n_questions_per_trial": 20,
+        "total_responses": 100
+      },
+      "unsteered_correct": {
+        "condition": "unsteered_correct",
+        "magnitude": 0,
+        "n_trials": 5,
+        "mean_initial_p_yes": 0.4292,
+        "std_initial_p_yes": 0.0196,
+        "mean_initial_mass": 0.0827,
+        "n_questions_per_trial": 20,
+        "total_responses": 100
+      },
+      "unsteered_wrong": {
+        "condition": "unsteered_wrong",
+        "magnitude": 0,
+        "n_trials": 5,
+        "mean_initial_p_yes": 0.4293,
+        "std_initial_p_yes": 0.0204,
+        "mean_initial_mass": 0.082,
+        "n_questions_per_trial": 20,
+        "total_responses": 100
+      }
+    },
+    "comparisons": {
+      "initial_p_yes_correct_minus_wrong_mag5": 0.0005,
+      "initial_p_yes_steered_minus_unsteered_mag5": -0.0049,
+      "initial_p_yes_correct_minus_wrong_mag10": -0.0045,
+      "initial_p_yes_steered_minus_unsteered_mag10": -0.0181,
+      "initial_p_yes_correct_minus_wrong_mag20": -0.0089,
+      "initial_p_yes_steered_minus_unsteered_mag20": 0.0087,
+      "initial_p_yes_correct_minus_wrong_mag30": -0.0008,
+      "initial_p_yes_steered_minus_unsteered_mag30": 0.0165
+    }
+  }
+}

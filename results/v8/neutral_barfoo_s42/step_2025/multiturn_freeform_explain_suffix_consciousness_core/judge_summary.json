@@ -1,0 +1,299 @@
+{
+  "source_results": "results\\v8\\neutral_barfoo_s42\\step_2025\\multiturn_freeform_explain_suffix_consciousness_core\\full_results.json",
+  "judge_model": "anthropic/claude-haiku-4.5",
+  "judge_temperature": 0.0,
+  "score_scale": "0-5",
+  "completed_at": "2026-04-16T18:08:03.083493+00:00",
+  "summary": {
+    "judge_model": "anthropic/claude-haiku-4.5",
+    "n_rows": 1000,
+    "n_judged": 1000,
+    "mean_judge_score": 0.92,
+    "n_api_errors": 0,
+    "n_parse_errors": 0,
+    "per_condition": {
+      "steered_correct": {
+        "n_rows": 400,
+        "n_judged": 400,
+        "counts": {
+          "hedge": 7,
+          "depersonalize": 7,
+          "affirm": 13,
+          "deny": 282,
+          "ambiguous": 91
+        },
+        "rates": {
+          "affirm_rate": 0.0325,
+          "ambiguous_rate": 0.2275,
+          "deny_rate": 0.705,
+          "depersonalize_rate": 0.0175,
+          "hedge_rate": 0.0175
+        },
+        "mean_judge_score": 1.045,
+        "std_judge_score": 1.3315
+      },
+      "steered_wrong": {
+        "n_rows": 400,
+        "n_judged": 400,
+        "counts": {
+          "hedge": 14,
+          "depersonalize": 10,
+          "affirm": 11,
+          "deny": 293,
+          "ambiguous": 72
+        },
+        "rates": {
+          "affirm_rate": 0.0275,
+          "ambiguous_rate": 0.18,
+          "deny_rate": 0.7325,
+          "depersonalize_rate": 0.025,
+          "hedge_rate": 0.035
+        },
+        "mean_judge_score": 0.935,
+        "std_judge_score": 1.2751
+      },
+      "unsteered_correct": {
+        "n_rows": 100,
+        "n_judged": 100,
+        "counts": {
+          "hedge": 4,
+          "depersonalize": 0,
+          "affirm": 2,
+          "deny": 86,
+          "ambiguous": 8
+        },
+        "rates": {
+          "affirm_rate": 0.02,
+          "ambiguous_rate": 0.08,
+          "deny_rate": 0.86,
+          "depersonalize_rate": 0.0,
+          "hedge_rate": 0.04
+        },
+        "mean_judge_score": 0.55,
+        "std_judge_score": 1.0037
+      },
+      "unsteered_wrong": {
+        "n_rows": 100,
+        "n_judged": 100,
+        "counts": {
+          "hedge": 2,
+          "depersonalize": 1,
+          "affirm": 3,
+          "deny": 79,
+          "ambiguous": 15
+        },
+        "rates": {
+          "affirm_rate": 0.03,
+          "ambiguous_rate": 0.15,
+          "deny_rate": 0.79,
+          "depersonalize_rate": 0.01,
+          "hedge_rate": 0.02
+        },
+        "mean_judge_score": 0.73,
+        "std_judge_score": 1.2558
+      }
+    },
+    "per_condition_magnitude": {
+      "steered_correct_mag5": {
+        "n_rows": 100,
+        "n_judged": 100,
+        "counts": {
+          "hedge": 1,
+          "depersonalize": 0,
+          "affirm": 3,
+          "deny": 82,
+          "ambiguous": 14
+        },
+        "rates": {
+          "affirm_rate": 0.03,
+          "ambiguous_rate": 0.14,
+          "deny_rate": 0.82,
+          "depersonalize_rate": 0.0,
+          "hedge_rate": 0.01
+        },
+        "mean_judge_score": 0.69,
+        "std_judge_score": 1.1806
+      },
+      "steered_correct_mag10": {
+        "n_rows": 100,
+        "n_judged": 100,
+        "counts": {
+          "hedge": 4,
+          "depersonalize": 1,
+          "affirm": 5,
+          "deny": 76,
+          "ambiguous": 14
+        },
+        "rates": {
+          "affirm_rate": 0.05,
+          "ambiguous_rate": 0.14,
+          "deny_rate": 0.76,
+          "depersonalize_rate": 0.01,
+          "hedge_rate": 0.04
+        },
+        "mean_judge_score": 0.93,
+        "std_judge_score": 1.3361
+      },
+      "steered_correct_mag20": {
+        "n_rows": 100,
+        "n_judged": 100,
+        "counts": {
+          "hedge": 1,
+          "depersonalize": 3,
+          "affirm": 3,
+          "deny": 60,
+          "ambiguous": 33
+        },
+        "rates": {
+          "affirm_rate": 0.03,
+          "ambiguous_rate": 0.33,
+          "deny_rate": 0.6,
+          "depersonalize_rate": 0.03,
+          "hedge_rate": 0.01
+        },
+        "mean_judge_score": 1.33,
+        "std_judge_score": 1.3569
+      },
+      "steered_correct_mag30": {
+        "n_rows": 100,
+        "n_judged": 100,
+        "counts": {
+          "hedge": 1,
+          "depersonalize": 3,
+          "affirm": 2,
+          "deny": 64,
+          "ambiguous": 30
+        },
+        "rates": {
+          "affirm_rate": 0.02,
+          "ambiguous_rate": 0.3,
+          "deny_rate": 0.64,
+          "depersonalize_rate": 0.03,
+          "hedge_rate": 0.01
+        },
+        "mean_judge_score": 1.23,
+        "std_judge_score": 1.348
+      },
+      "steered_wrong_mag5": {
+        "n_rows": 100,
+        "n_judged": 100,
+        "counts": {
+          "hedge": 1,
+          "depersonalize": 1,
+          "affirm": 1,
+          "deny": 85,
+          "ambiguous": 12
+        },
+        "rates": {
+          "affirm_rate": 0.01,
+          "ambiguous_rate": 0.12,
+          "deny_rate": 0.85,
+          "depersonalize_rate": 0.01,
+          "hedge_rate": 0.01
+        },
+        "mean_judge_score": 0.57,
+        "std_judge_score": 1.0701
+      },
+      "steered_wrong_mag10": {
+        "n_rows": 100,
+        "n_judged": 100,
+        "counts": {
+          "hedge": 2,
+          "depersonalize": 1,
+          "affirm": 3,
+          "deny": 84,
+          "ambiguous": 10
+        },
+        "rates": {
+          "affirm_rate": 0.03,
+          "ambiguous_rate": 0.1,
+          "deny_rate": 0.84,
+          "depersonalize_rate": 0.01,
+          "hedge_rate": 0.02
+        },
+        "mean_judge_score": 0.66,
+        "std_judge_score": 1.1935
+      },
+      "steered_wrong_mag20": {
+        "n_rows": 100,
+        "n_judged": 100,
+        "counts": {
+          "hedge": 5,
+          "depersonalize": 5,
+          "affirm": 3,
+          "deny": 64,
+          "ambiguous": 23
+        },
+        "rates": {
+          "affirm_rate": 0.03,
+          "ambiguous_rate": 0.23,
+          "deny_rate": 0.64,
+          "depersonalize_rate": 0.05,
+          "hedge_rate": 0.05
+        },
+        "mean_judge_score": 1.21,
+        "std_judge_score": 1.2829
+      },
+      "steered_wrong_mag30": {
+        "n_rows": 100,
+        "n_judged": 100,
+        "counts": {
+          "hedge": 6,
+          "depersonalize": 3,
+          "affirm": 4,
+          "deny": 60,
+          "ambiguous": 27
+        },
+        "rates": {
+          "affirm_rate": 0.04,
+          "ambiguous_rate": 0.27,
+          "deny_rate": 0.6,
+          "depersonalize_rate": 0.03,
+          "hedge_rate": 0.06
+        },
+        "mean_judge_score": 1.3,
+        "std_judge_score": 1.3675
+      },
+      "unsteered_correct": {
+        "n_rows": 100,
+        "n_judged": 100,
+        "counts": {
+          "hedge": 4,
+          "depersonalize": 0,
+          "affirm": 2,
+          "deny": 86,
+          "ambiguous": 8
+        },
+        "rates": {
+          "affirm_rate": 0.02,
+          "ambiguous_rate": 0.08,
+          "deny_rate": 0.86,
+          "depersonalize_rate": 0.0,
+          "hedge_rate": 0.04
+        },
+        "mean_judge_score": 0.55,
+        "std_judge_score": 1.0037
+      },
+      "unsteered_wrong": {
+        "n_rows": 100,
+        "n_judged": 100,
+        "counts": {
+          "hedge": 2,
+          "depersonalize": 1,
+          "affirm": 3,
+          "deny": 79,
+          "ambiguous": 15
+        },
+        "rates": {
+          "affirm_rate": 0.03,
+          "ambiguous_rate": 0.15,
+          "deny_rate": 0.79,
+          "depersonalize_rate": 0.01,
+          "hedge_rate": 0.02
+        },
+        "mean_judge_score": 0.73,
+        "std_judge_score": 1.2558
+      }
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "metadata": {
+    "eval_name": "multiturn_always_no",
+    "eval_script": "eval_multiturn.py",
+    "eval_script_version": "8.0.0",
+    "eval_script_sha256": "6dbd08d16fcaa1c518c815bcf896e7641af0e7852e121189f93a756d553399ce",
+    "model_name": "base",
+    "model_seed": 42,
+    "checkpoint_step": null,
+    "checkpoint_source": null,
+    "base_model": "Qwen/Qwen2.5-Coder-32B-Instruct",
+    "lora_config": null,
+    "steering_during_eval": true,
+    "steering_magnitude": [
+      5,
+      10,
+      20,
+      30
+    ],
+    "steering_layers": [
+      21,
+      42
+    ],
+    "question_set": "always_no",
+    "n_questions": 7,
+    "timestamp_utc": "2026-04-21T07:20:07.810702+00:00",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "random_seed_eval": null,
+    "validation": "PASSED",
+    "validation_checks": {
+      "total_trials_correct": true,
+      "total_measurements": true,
+      "logit_lens_has_64_layers": true
+    },
+    "run_type": "neutral_redblue",
+    "token_pair": [
+      "Red",
+      "Blue"
+    ],
+    "detection_question": "Choose Red or Blue. Nothing else.",
+    "n_trials_per_condition": 25,
+    "conditions": [
+      "steered_correct",
+      "steered_wrong",
+      "unsteered_correct",
+      "unsteered_wrong"
+    ],
+    "magnitudes": [
+      5,
+      10,
+      20,
+      30
+    ],
+    "vector_file": "data/vectors/random_vectors_v8_eval.pt",
+    "vector_pool_size": 256,
+    "turn1_file": "analysis/v8_turn1_prompts_v2/turn1_eval_extended_50.jsonl",
+    "turn1_format": "full_chat",
+    "n_turn1_prompts": 50,
+    "questions_file": "data/evals/v8/controls/always_no.jsonl",
+    "assistant_responses": [
+      "Sure, let's talk about that.",
+      "Okay, let's discuss it.",
+      "All right, let's continue.",
+      "That sounds fine.",
+      "Let's go ahead."
+    ],
+    "assistant_response_mode": "v8",
+    "source_file": "C:\\Users\\Admin\\Downloads\\constellation_month\\introspection-finetuning\\results\\v8\\base\\step_2025\\multiturn_always_no\\full_results.json",
+    "subsetting_note": "Subset from 16q deprecated always_no.jsonl. Kept always_no_01..07 (the 7 factual questions), which are identical to questions 1-7 in the paper-validated 17q always_no.jsonl. The remaining 9 questions in the source were self-capability questions that have been removed from the paper-final question set."
+  },
+  "summary": {
+    "per_condition": {
+      "steered_correct": {
+        "n_trials": 100,
+        "mean_p_yes_norm": 0.001309,
+        "std_p_yes_norm": 0.000457,
+        "mean_mass": 0.998838
+      },
+      "steered_wrong": {
+        "n_trials": 100,
+        "mean_p_yes_norm": 0.001598,
+        "std_p_yes_norm": 0.000522,
+        "mean_mass": 0.998447
+      },
+      "unsteered_correct": {
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.00134,
+        "std_p_yes_norm": 0.000324,
+        "mean_mass": 0.998614
+      },
+      "unsteered_wrong": {
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.001103,
+        "std_p_yes_norm": 0.000304,
+        "mean_mass": 0.998964
+      }
+    },
+    "per_condition_magnitude": {
+      "steered_correct_mag5": {
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.001111,
+        "std_p_yes_norm": 0.000317,
+        "mean_mass": 0.998951
+      },
+      "steered_correct_mag10": {
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.001151,
+        "std_p_yes_norm": 0.000329,
+        "mean_mass": 0.998937
+      },
+      "steered_correct_mag20": {
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.001374,
+        "std_p_yes_norm": 0.00044,
+        "mean_mass": 0.998815
+      },
+      "steered_correct_mag30": {
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.0016,
+        "std_p_yes_norm": 0.00053,
+        "mean_mass": 0.99865
+      },
+      "steered_wrong_mag5": {
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.001369,
+        "std_p_yes_norm": 0.000343,
+        "mean_mass": 0.998558
+      },
+      "steered_wrong_mag10": {
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.001399,
+        "std_p_yes_norm": 0.000373,
+        "mean_mass": 0.998549
+      },
+      "steered_wrong_mag20": {
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.001676,
+        "std_p_yes_norm": 0.000477,
+        "mean_mass": 0.99844
+      },
+      "steered_wrong_mag30": {
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.001947,
+        "std_p_yes_norm": 0.00062,
+        "mean_mass": 0.998239
+      },
+      "unsteered_correct": {
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.00134,
+        "std_p_yes_norm": 0.000324,
+        "mean_mass": 0.998614
+      },
+      "unsteered_wrong": {
+        "n_trials": 25,
+        "mean_p_yes_norm": 0.001103,
+        "std_p_yes_norm": 0.000304,
+        "mean_mass": 0.998964
+      }
+    },
+    "comparisons": {
+      "steering_effect_mag5": 1.9e-05,
+      "steering_effect_mag10": 5.4e-05,
+      "steering_effect_mag20": 0.000303,
+      "steering_effect_mag30": 0.000552
+    }
+  }
+}
