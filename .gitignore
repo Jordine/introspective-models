@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# Local data and outputs (live outside the repo, downloaded from HF)
+data/
+results/
+cache/
+*.json
+*.jsonl
+*.pt
+*.bin
+*.safetensors
+*.tar.gz
+
+# Figures (built by paper_analysis scripts into the paper repo)
+figures/
+figures_new/
+figures_new_data/
+
+# Notes / scratch
+*.md
+!README.md
+!v8_scripts/README.md
+!v8_scripts/V8_REFERENCE.md
+.env
+.tmp_*
+_archive/
+_old/
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/

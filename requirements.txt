@@ -1,0 +1,16 @@
+# NOTE: Install torch FIRST with the right CUDA index for your GPU driver:
+#   CUDA 12.x (driver 550+): pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu124
+#   CUDA 11.8 (driver 525+): pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu118
+#   CUDA 13.0 (driver 580+): pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu126
+# Then: pip install -r requirements.txt
+torch>=2.1,<2.7
+transformers>=4.40,<6.0
+accelerate
+scipy
+numpy
+tqdm
+peft>=0.7
+datasets
+huggingface_hub
+requests
+wandb
